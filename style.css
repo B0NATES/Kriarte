@@ -539,9 +539,32 @@ section {
   padding: 0.9rem 1rem;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.04);
-  color: var(--text);
+  background: rgba(255, 255, 255, 0.9);
+  color: #000;
   outline: none;
+}
+
+.enrollment-form select {
+  appearance: none;
+  padding-right: 3rem;
+  background:
+    linear-gradient(45deg, transparent 50%, #4b556f 50%),
+    linear-gradient(135deg, #4b556f 50%, transparent 50%),
+    rgba(255, 255, 255, 0.9);
+  background-position:
+    calc(100% - 1.35rem) calc(50% - 0.12rem),
+    calc(100% - 1rem) calc(50% - 0.12rem),
+    0 0;
+  background-size:
+    0.45rem 0.45rem,
+    0.45rem 0.45rem,
+    100% 100%;
+  background-repeat: no-repeat;
+}
+
+.enrollment-form select option {
+  color: #10131f;
+  background: #f4f7fb;
 }
 
 .enrollment-form input::placeholder,
